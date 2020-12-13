@@ -3,7 +3,7 @@ Welcome to ADP (Automatic Data Processing) Interview Questions Wiki for Java Dev
 Round-1 <br/>
 MCQ question on OOPS and Core Java. <br/>
 Ques 1. Write a code to find the second highest number from the given array of numbers. &nbsp; [Solution](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/src/adp_codingchallenge/FindSecondLargestNumberFrmArray.java) <br/>  
-Ques 2. Write a code to find the number of palindromes in a given string. <br/>
+Ques 2. Write a code to find the number of palindromes in a given string. &nbsp; [Solution](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/src/adp_codingchallenge/CountDistinctPalindromeStrings.java)
 
 
 ROUND-2  <br/>
