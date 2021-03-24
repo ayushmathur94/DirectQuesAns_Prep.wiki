@@ -10,7 +10,8 @@
 
 2. Define Java as a Platform ? 
 
-        Since Java has its own runtime environment (JRE) and API. It includes an execution engine, a compiler, and a set of libraries in it.
+        Since Java has its own runtime environment (JRE) and API. It includes an execution engine, 
+        a compiler, and a set of libraries in it.
 
 
 3. Where Java is used ?
