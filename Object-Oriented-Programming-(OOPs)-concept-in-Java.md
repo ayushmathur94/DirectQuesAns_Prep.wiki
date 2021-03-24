@@ -13,4 +13,7 @@
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
-    For example, a method that adds two integers. The internal processing of the method is hidden from the outer world.
+    For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
+    world.
+    Since all the methods of the interface are abstract and the user doesn’t know how a method is written except the 
+    method signature/prototype. Using interfaces, you can achieve (complete) abstraction.
