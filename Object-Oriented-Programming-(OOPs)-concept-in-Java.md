@@ -11,6 +11,6 @@
 
 2.)  What is Abstraction ? 
 
-Abstraction is the concept of hiding of internal implementation while showing only the basic interface to the user. 
+    Abstraction is the concept of hiding of internal implementation while showing only the basic interface to the user. 
 
-For example, a method that adds two integers. The internal processing of the method is hidden from the outer world.
+    For example, a method that adds two integers. The internal processing of the method is hidden from the outer world.
