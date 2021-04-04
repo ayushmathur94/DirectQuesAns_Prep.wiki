@@ -25,4 +25,5 @@
     class but the methods declared in interface are by default abstract (only method signature, no body). Also, the
     variables declared in an interface are public, static & final by default. 
 
-4.) 
+ Another way to achieve abstraction in Java, is with interfaces.
+
