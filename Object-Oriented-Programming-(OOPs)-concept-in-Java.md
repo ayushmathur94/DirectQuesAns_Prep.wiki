@@ -30,5 +30,32 @@ Another way to achieve abstraction in Java, is with interfaces.
     abstract (only method signature, no body). Also, the variables declared in an interface are public, static
     & final by default. To access the interface methods, the interface must be  "implemented" (kinda like inherited) 
     by another class with the implements keyword (instead of extends). The body of the interface method is provided
-    by the "implement" class
+    by the "implement" class. The class that implements interface must implement all the methods of that interface. 
+    Also, java programming language does not allow you to extend more than one class, However you can implement more
+    than one interfaces in your class.
     Eg. 
+                 
+
+
+             interface Inf1{
+             public void method1();
+             }
+           interface Inf2 extends Inf1 {
+           public void method2();
+           }
+           public class Demo implements Inf2{
+       /* Even though this class is only implementing the
+        * interface Inf2, it has to implement all the methods 
+        * of Inf1 as well because the interface Inf2 extends Inf1
+        */
+          public void method1(){
+         System.out.println("method1");
+        }
+        public void method2(){
+	System.out.println("method2");
+        }
+        public static void main(String args[]){
+	 Inf2 obj = new Demo();
+	obj.method2();
+        } 
+      }
