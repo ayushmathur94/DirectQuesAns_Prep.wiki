@@ -26,11 +26,10 @@ Another way to achieve abstraction in Java, is with interfaces.
 
 3.) What is an interface in Java?
     
-    Interface looks like a class but it is not a class. The methods declared in interface are by default 
-    abstract (only method signature, no body). Also, the variables declared in an interface are public, static
-    & final by default. To access the interface methods, the interface must be  "implemented" (kinda like inherited) 
-    by another class with the implements keyword (instead of extends). The body of the interface method is provided
-    by the "implement" class. The class that implements interface must implement all the methods of that interface. 
+    The methods declared in interface are by default abstract (only method signature, no body).  To access the 
+    interface methods, the interface must be "implemented" (kinda like inherited) by another class with the 
+    implements keyword (instead of extends). The body of the interface method is provided by the "implement" class.
+    The class that implements interface must implement all the methods of that interface. 
     Also, java programming language does not allow you to extend more than one class, However you can implement more
     than one interfaces in your class.
     Eg. 
