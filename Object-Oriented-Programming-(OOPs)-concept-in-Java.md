@@ -15,8 +15,9 @@
     to the user. 
     For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
     world.  
-    Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are abstract and the user doesn’t know how a 
-    method is written except the method signature/prototype. 
+    Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are abstract and 
+    the user doesn’t know how a  method is written except the method signature/prototype. 
+  
 
 [Example of abstraction via abstract class](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
 <br/>Another way to achieve abstraction in Java, is with interfaces.
