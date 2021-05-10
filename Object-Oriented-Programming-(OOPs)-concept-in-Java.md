@@ -15,14 +15,20 @@
     to the user. 
     For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
     world.  
-    Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are abstract and 
-    the user doesn’t know how a  method is written except the method signature/prototype. 
+
+
+    Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
+    from another class).
+    Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by 
+    the subclass (inherited from).
   
-
-[Example of abstraction via abstract class](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
-<br/>Another way to achieve abstraction in Java, is with interfaces.
+ [Example of abstraction via abstract class](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
 
 
+    Another way to achieve abstraction in Java, is with interfaces.
+
+    Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are 
+    abstract and the user doesn’t know how a  method is written except the method signature/prototype. 
 
 3.) What is an interface in Java?
     
