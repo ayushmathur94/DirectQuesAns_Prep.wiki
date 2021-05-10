@@ -18,7 +18,7 @@
 
 
     Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
-    from another class).
+    from another class). Abstract class can have abstract as well as non abstract methods.
     Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by 
     the subclass (inherited from).
   
