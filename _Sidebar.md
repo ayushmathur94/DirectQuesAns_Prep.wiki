@@ -1,0 +1,1 @@
+[Basic Java Intro Questions](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Basic-Java-Intro-Questions)
