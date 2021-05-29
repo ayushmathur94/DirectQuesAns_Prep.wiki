@@ -1,4 +1,4 @@
-1. What is Java ? 
+**1.** **What is Java** **?** 
  
         Java is general purpose , class based , object oriented programming language. Java is strictly typed 
         language, meaning variables and functions must be explicitly(clearly, unambiguously) defined.
@@ -8,13 +8,13 @@
          purpose programming languages.
 
 
-2. Define Java as a Platform ? 
+**2.** **Define Java as a Platform** **?** 
 
         Since Java has its own runtime environment (JRE) and API. It includes an execution engine, a compiler
         and a set of libraries in it.
 
 
-3. Where Java is used ?
+**3.** **Where Java is used** **?**
 
         1.) Desktop Applications
         2.) Web Apps   (ex. irctc.com)
