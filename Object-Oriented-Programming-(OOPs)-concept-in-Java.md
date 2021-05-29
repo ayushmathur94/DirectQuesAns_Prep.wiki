@@ -22,7 +22,7 @@
     Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by 
     the subclass (inherited from).
   
- [Example of abstraction via abstract class](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
+ [**Example of abstraction via abstract class**](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
 
 
     Another way to achieve abstraction in Java, is with interfaces.
@@ -37,14 +37,14 @@
     implements keyword (instead of extends). The body of the interface method is provided by the "implement" class.
     The class that implements interface must implement/have all the methods of that interface.
     
-[Example of abstraction via Inferface](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/src/abstractionInterfaceExample/ClassFirstOneImpl.java)
+[**Example of abstraction via Inferface**](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/src/abstractionInterfaceExample/ClassFirstOneImpl.java)
 
     > The variables declared in an interface are public, static & final by default. 
 
     > Java programming language does not allow you to extend more than one class, However you can implement more
     than one interfaces in your class.
    
-[Example of Abstraction via More Than One Interfaces](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/abstractionInterfaceExample/multipleInterfacesForOneClass) 
+[**Example of Abstraction via More Than One Interfaces**](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/abstractionInterfaceExample/multipleInterfacesForOneClass) 
     
 
             
