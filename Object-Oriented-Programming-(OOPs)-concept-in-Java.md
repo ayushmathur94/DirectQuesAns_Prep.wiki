@@ -1,4 +1,4 @@
-1.) What are concepts of Object Oriented Programming (OOPs) ?
+**1.)** **What are concepts of Object Oriented Programming (OOPs)** **?**
     
     1.   Absraction 
     2.   Encapsulation
@@ -9,7 +9,7 @@
     7.   Aggregation
 
 
-2.)  What is Abstraction ? 
+**2.)**  **What is Abstraction**  **?**
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
