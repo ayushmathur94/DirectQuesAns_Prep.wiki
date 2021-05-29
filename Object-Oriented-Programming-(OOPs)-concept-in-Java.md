@@ -30,7 +30,7 @@
     Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are 
     abstract and the user doesn’t know how a  method is written except the method signature/prototype. 
 
-3.) What is an interface in Java?
+**3.)** **What is an interface in Java?**
     
     > The methods declared in interface are by default abstract (only method signature, no body).  To access the 
     interface methods, the interface must be "implemented" (kinda like inherited) by another class with the 
