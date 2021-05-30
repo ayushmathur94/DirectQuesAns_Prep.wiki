@@ -46,7 +46,7 @@
    
 [**Example of Abstraction via More Than One Interfaces**](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/abstractionInterfaceExample/multipleInterfacesForOneClass) 
     
-What is difference between abstract class and interface ?
+**4.)** **What is difference between abstract class and interface ?**
 ![absVsInt](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/InterfaceVsAbstract.jpg)
 
             
