@@ -16,9 +16,9 @@
     For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
     world.  
 
-
     Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
-    from another class). Abstract class can have abstract as well as non abstract methods.
+    from another class). Abstract class can have abstract as well as non-abstract methods.
+   
     Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by 
     the subclass (inherited from).
   
@@ -35,7 +35,7 @@
     > The methods declared in interface are by default abstract (only method signature, no body).  To access the 
     interface methods, the interface must be "implemented" (kinda like inherited) by another class with the 
     implements keyword (instead of extends). The body of the interface method is provided by the "implement" class.
-    The class that implements interface must implement/have all the methods of that interface.
+    > The class that implements interface must implement/have all the methods of that interface.
     
 [**Example of abstraction via Inferface**](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/src/abstractionInterfaceExample/ClassFirstOneImpl.java)
 
