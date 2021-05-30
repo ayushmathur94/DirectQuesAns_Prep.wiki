@@ -9,7 +9,7 @@
     7.   Aggregation
 
 
-**2.)**  **What is Abstraction**  **?**
+### 2.) What is Abstraction
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
