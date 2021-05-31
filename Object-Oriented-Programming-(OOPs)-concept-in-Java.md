@@ -54,14 +54,16 @@
 ### 5.) What is Encapsulation ?
     > Encapsulation in Java is a process of wrapping data and code (function/method) together under a single unit.
     > It’s the mechanism to bind together the data and the function that work on it.
-    > Encapsulation is the process of hiding Objects’ properties from the outer world and provides methods to access them.
+    > Encapsulation is the process of hiding Objects’ properties from the outer world and provides methods
+      to access them.
     > Encapsulation hides the objects’ data, so it’s also called data-hiding.
     > Encapsulation is one of the ways to achieve abstraction in Object-oriented programming.
 
 ***6.)*** What are the ways to achieve encapsulation in JAVA ?***
       
     Encapsulation in Java 
-    We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and setter methods for them.
+    We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and setter methods 
+    for them.
 
 
 
