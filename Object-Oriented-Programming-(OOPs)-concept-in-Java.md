@@ -59,7 +59,7 @@
     > Encapsulation hides the objects’ data, so it’s also called data-hiding.
     > Encapsulation is one of the ways to achieve abstraction in Object-oriented programming.
 
-***6.)*** What are the ways to achieve encapsulation in JAVA ?***
+**6.)** **What are the ways to achieve encapsulation in JAVA ?**
     
     We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and 
     setter methods for them.
