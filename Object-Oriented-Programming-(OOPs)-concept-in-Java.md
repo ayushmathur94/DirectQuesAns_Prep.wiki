@@ -9,12 +9,14 @@
     7.   Aggregation
 
 
-### 2.) What is Abstraction
+### 2.) What is Abstraction ?
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
     For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
     world.  
+
+    Ways to Achieve Abstraction :   1.) Using Abstract Class        2.) Using Interface
 
     Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
     from another class). Abstract class can have abstract as well as non-abstract methods.
@@ -30,7 +32,7 @@
     Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are 
     abstract and the user doesn’t know how a  method is written except the method signature/prototype. 
 
-**3.)** **What is an interface in Java?**
+**3.)** **What is an interface in Java ?**
     
     > The methods declared in interface are by default abstract (only method signature, no body).  To access the 
     interface methods, the interface must be "implemented" (kinda like inherited) by another class with the 
@@ -48,5 +50,19 @@
     
 **4.)** **What is difference between abstract class and interface ?**
 ![absVsInt](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/InterfaceVsAbstract.jpg)
+
+### 5.) What is Encapsulation ?
+    > Encapsulation in Java is a process of wrapping data and code (function/method) together under a single unit.
+    > It’s the mechanism to bind together the data and the function that work on it.
+    > Encapsulation is the process of hiding Objects’ properties from the outer world and provides methods to access them.
+    > Encapsulation hides the objects’ data, so it’s also called data-hiding.
+    > Encapsulation is one of the ways to achieve abstraction in Object-oriented programming.
+
+***6.)*** What are the ways to achieve encapsulation in JAVA ?***
+      
+    Encapsulation in Java 
+    We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and setter methods for them.
+
+
 
             
