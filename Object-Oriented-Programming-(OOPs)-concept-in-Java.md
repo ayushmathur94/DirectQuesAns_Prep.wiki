@@ -60,10 +60,9 @@
     > Encapsulation is one of the ways to achieve abstraction in Object-oriented programming.
 
 ***6.)*** What are the ways to achieve encapsulation in JAVA ?***
-      
-    Encapsulation in Java 
-    We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and setter methods 
-    for them.
+    
+    We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and setter 
+    methods for them.
 
 
 
