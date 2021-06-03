@@ -63,6 +63,37 @@
     
     We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and 
     setter methods for them.
+     
+     public class Data {
+
+	 private int id;
+	 private String value;
+
+	 public int getId() {
+		return id;
+	 }
+
+	 public void setId(int id) {
+		this.id = id;
+	 }
+
+	 public String getValue() {
+		return value;
+	 }
+
+	 public void setValue(String value) {
+		this.value = value;
+	 }
+
+       }
+
+**7.)** **What are advantages of Encapsulation ?**
+ 
+      > code is loosely coupled  (We can change the class variable  name (not instance variable) without affecting 
+       the client programs, by depreciating old methods and providing new getter and setters with new class variable names)
+      > code is more secure 
+      > code reusability 
+      > helps provide access control for Object properties
 
 
 
