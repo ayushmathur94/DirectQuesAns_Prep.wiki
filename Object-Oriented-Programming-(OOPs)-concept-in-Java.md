@@ -103,10 +103,13 @@
         and methods) of another class (parent class).
       > Java Inheritance is used when we have is-a relationship between objects.
       > Inheritance in Java is implemented using extends keyword.
-
+      
       Terminologies related to inheritance :
       Super Class: The class whose features are inherited is known as superclass(or a base class or a parent class).
       Sub Class: The class that inherits the other class is known as a subclass(or a derived class, extended class, 
       or child class). The subclass can add its own fields and methods in addition to superclass fields and methods.
-
+      
+       class derived-class extends base-class{
+             // methods and fields
+        }
             
