@@ -99,8 +99,8 @@
 
 ### 8.) What is Inheritance ?
       > Inheritance in java is one of the core concepts of Object Oriented Programming.
-      > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior (ie. fields and methods)
-        of another class (parent class).
+      > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior 
+        (ie. fields and methods) of another class (parent class).
       > 
 
             
