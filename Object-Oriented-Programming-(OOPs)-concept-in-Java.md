@@ -101,6 +101,12 @@
       > Inheritance in java is one of the core concepts of Object Oriented Programming.
       > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior (ie. fields
         and methods) of another class (parent class).
-      > 
+      > Java Inheritance is used when we have is-a relationship between objects.
+      > Inheritance in Java is implemented using extends keyword.
+
+      Terminologies related to inheritance :
+      Super Class: The class whose features are inherited is known as superclass(or a base class or a parent class).
+      Sub Class: The class that inherits the other class is known as a subclass(or a derived class, extended class, 
+      or child class). The subclass can add its own fields and methods in addition to the superclass fields and methods.
 
             
