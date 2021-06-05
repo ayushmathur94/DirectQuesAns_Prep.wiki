@@ -1,4 +1,4 @@
-**1.)** **What are concepts of Object Oriented Programming (OOPs)** **?**
+**Q1.)** **What are concepts of Object Oriented Programming (OOPs)** **?**
     
     1.   Absraction 
     2.   Encapsulation
@@ -9,7 +9,7 @@
     7.   Aggregation
 
 
-### 2.) What is Abstraction ?
+### Q2.) What is Abstraction ?
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
@@ -32,7 +32,7 @@
     Using interfaces, you can achieve (complete) abstraction. Since all the methods of the interface are 
     abstract and the user doesn’t know how a  method is written except the method signature/prototype. 
 
-**3.)** **What is an interface in Java ?**
+**Q3.)** **What is an interface in Java ?**
     
     > The methods declared in interface are by default abstract (only method signature, no body).  To access the 
     interface methods, the interface must be "implemented" (kinda like inherited) by another class with the 
@@ -48,10 +48,10 @@
    
 [**Example of Abstraction via More Than One Interfaces**](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/abstractionInterfaceExample/multipleInterfacesForOneClass) 
     
-**4.)** **What is difference between abstract class and interface ?**
+**Q4.)** **What is difference between abstract class and interface ?**
 ![absVsInt](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/master/InterfaceVsAbstract.jpg)
 
-### 5.) What is Encapsulation ?
+### Q5.) What is Encapsulation ?
     > Encapsulation in Java is a process of wrapping data and code (function/method) together under a single unit.
     > It’s the mechanism to bind together the data and the function that work on it.
     > Encapsulation is the process of hiding Objects’ properties from the outer world and provides methods
@@ -59,7 +59,7 @@
     > Encapsulation hides the objects’ data, so it’s also called data-hiding.
     > Encapsulation is one of the ways to achieve abstraction in Object-oriented programming.
 
-**6.)** **What are the ways to achieve encapsulation in JAVA ?**
+**Q6.)** **What are the ways to achieve encapsulation in JAVA ?**
     
     We can achieve encapsulation in Java by declaring all class fields as private and then provide public getter and 
     setter methods for them.
@@ -87,7 +87,7 @@
 
        }
 
-**7.)** **What are advantages of Encapsulation ?**
+**Q7.)** **What are advantages of Encapsulation ?**
  
       > code is loosely coupled  (We can change the class variable  name (not instance variable) without affecting 
        the client programs, by depreciating old methods and providing new getter and setters with new class variable
@@ -97,7 +97,7 @@
       > helps provide access control for Object properties
 
 
-### 8.) What is Inheritance ?
+### Q8.) What is Inheritance ?
       > Inheritance in java is one of the core concepts of Object Oriented Programming.
       > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior (ie. fields
         and methods) of another class (parent class).
@@ -113,3 +113,4 @@
              // methods and fields
         }
             
+
