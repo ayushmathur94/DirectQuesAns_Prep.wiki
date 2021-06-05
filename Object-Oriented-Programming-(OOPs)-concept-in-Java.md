@@ -90,7 +90,8 @@
 **7.)** **What are advantages of Encapsulation ?**
  
       > code is loosely coupled  (We can change the class variable  name (not instance variable) without affecting 
-       the client programs, by depreciating old methods and providing new getter and setters with new class variable names)
+       the client programs, by depreciating old methods and providing new getter and setters with new class variable
+       names)
       > code is more secure 
       > code reusability 
       > helps provide access control for Object properties
@@ -98,8 +99,8 @@
 
 ### 8.) What is Inheritance ?
       > Inheritance in java is one of the core concepts of Object Oriented Programming.
-      > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior (ie. fields and methods) of
-        another class (parent class).
+      > Its a mechanism by which one class is allowed to inherit all the properties/features and behavior (ie. fields and methods)
+        of another class (parent class).
       > 
 
             
