@@ -120,5 +120,5 @@
 
 **Q9.)** **What are the types of Inheritance in Java ?** 
 
-     1.) Single Inheritance 2.)MultiLevel Inheritance 3.)Hierarchical Inheritance  4.)Multiple Inheritance
+     1.) Single Inheritance  2.) MultiLevel Inheritance  3.) Hierarchical Inheritance  4.) Multiple Inheritance
 
