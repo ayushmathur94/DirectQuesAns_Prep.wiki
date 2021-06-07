@@ -112,5 +112,13 @@
        class derived-class extends base-class{
              // methods and fields
         }
+
+     > by using the object of the subclass we can also access the members of a superclass. 
            
 [Example of Inheritance in Java](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/inheritance/basicExampleinherit)
+
+
+**Q9.)** **What are the types of Inheritance in Java ?** 
+
+     1.) Single Inheritance 2.)MultiLevel Inheritance 3.)Hierarchical Inheritance  4.)Multiple Inheritance
+
