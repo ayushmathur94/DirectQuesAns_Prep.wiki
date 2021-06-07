@@ -148,3 +148,4 @@
       > Hybrid Inheritance is not directly supported by Java.But you can achieve Hybrid inheritance in Java 
        using Interfaces.
 
+### Q.) What is Polymorphism ?
