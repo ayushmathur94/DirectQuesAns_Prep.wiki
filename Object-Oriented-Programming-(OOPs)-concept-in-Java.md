@@ -127,8 +127,8 @@
       In Single Inheritance , subclasses inherit features of (only) one superclass. 
 
      2.) MultiLevel Inheritance : 
-       In MultiLevel Inheritance , a derived class will be inheriting a parent class and as well as the derived class also
-       act as the parent class to other class.
+       In MultiLevel Inheritance , a derived class will be inheriting a parent class and as well as the derived class 
+       also act as the parent class to other class.
 
      3.) Hierarchical Inheritance:
        In Hierarchical Inheritance, one parent class will be inherited by many sub classes.
