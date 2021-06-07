@@ -113,6 +113,4 @@
              // methods and fields
         }
            
-
-
-
+[Example of Inheritance in Java](https://github.com/ayushmathur94/InterviewSpecificPrep/tree/master/src/inheritance/basicExampleinherit)
