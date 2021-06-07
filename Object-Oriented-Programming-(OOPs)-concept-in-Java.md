@@ -135,7 +135,7 @@
        ClassA will be inherited by ClassB, ClassC and ClassD
 
      4.) Multiple Inheritance :
-       In multiple Inheritance , one class can have more than one parent class and inherit features from all parent classes.
+       In multiple Inheritance , one class can have more than one parent class and inherit features from all parent classes
        Multiple Inheritance is nothing but one class extending more than one class.
        Multiple Inheritance is not directly supported by Java. But you can achieve Multiple Inheritance in Java 
        using Interfaces.
