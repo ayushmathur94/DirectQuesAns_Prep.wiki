@@ -168,6 +168,14 @@
         one function with the same name in one class having a different prototype. Function overloading is one of the ways to achieve polymorphism but 
         it depends on technology that which type of polymorphism we adopt. In java, we achieve function overloading at compile-Time.
 
+        Run-Time Polymorphism: Whenever an object is bound with the functionality at run time, this is known as runtime polymorphism. The runtime 
+        polymorphism can be achieved by method overriding. Java virtual machine determines the proper method to call at the runtime, not at the compile 
+        time. It is also called dynamic or late binding. Method overriding says child class has the same method as declared in the parent class. It 
+        means if child class provides the specific implementation of the method that has been provided by one of its parent class then it is known as 
+        method overriding.
+
+[difference bw runtime and compiletime polymorphism](https://www.geeksforgeeks.org/difference-between-compile-time-and-run-time-polymorphism-in-java/)
+
 ***Q.)*** ***How Inheritance and polymorphism are connected ?***
         
          Polymorphism occurs when we have many classes that are related to each other by inheritance.
