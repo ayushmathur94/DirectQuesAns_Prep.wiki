@@ -149,7 +149,8 @@
        using Interfaces.
 
 ### Q.) What is Polymorphism ?
-      Polymorphism in Java is a concept by which we can perform a single action in different ways. So polymorphism means many forms/behaviors. 
+      Polymorphism refers to the ability of OOPs programming languages to differentiate between entities with the same name efficiently. This is done 
+      by Java with the help of the signature and declaration of these entities. So polymorphism means many forms/behaviors. 
       Defining a method in multiple classes with the same name with different implementations for exhibiting different behaviors of the object 
       is called polymorphism.
       
@@ -161,11 +162,18 @@
         
         There are two types of polymorphism in Java: ***compile-time polymorphism*** and ***runtime polymorphism***
 
+        Compile Time Polymorphism: Whenever an object is bound with their functionality at the compile-time, this is known as the compile-time 
+        polymorphism. At compile-time, java knows which method to call by checking the method signatures. So this is called compile-time polymorphism 
+        or static or early binding. Compile-time polymorphism is achieved through method overloading. Method Overloading says you can have more than 
+        one function with the same name in one class having a different prototype. Function overloading is one of the ways to achieve polymorphism but 
+        it depends on technology that which type of polymorphism we adopt. In java, we achieve function overloading at compile-Time.
 
-***Q.)*** ***How Inheritance and polymorphism are connected ?
+***Q.)*** ***How Inheritance and polymorphism are connected ?***
         
          Polymorphism occurs when we have many classes that are related to each other by inheritance.
          Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows 
          us to perform a single action in different ways.
          For example, think of a superclass called Animal that has a method called animalSound(). Subclasses of Animals could be Pigs, Cats, Dogs, 
          Birds - And they also have their own implementation of an animal sound (the pig oinks, and the cat meows, etc.):
+
+
