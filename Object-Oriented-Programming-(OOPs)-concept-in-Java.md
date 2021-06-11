@@ -149,3 +149,23 @@
        using Interfaces.
 
 ### Q.) What is Polymorphism ?
+      Polymorphism in Java is a concept by which we can perform a single action in different ways. So polymorphism means many forms/behaviors. 
+      Defining a method in multiple classes with the same name with different implementations for exhibiting different behaviors of the object 
+      is called polymorphism.
+      
+      We can perform polymorphism in Java by using 
+      > Method Overriding 
+      > Method Overloading 
+
+***Q.)*** ***What are the types of Polymorphism ?***
+        
+        There are two types of polymorphism in Java: ***compile-time polymorphism*** and ***runtime polymorphism***
+
+
+***Q.)*** ***How Inheritance and polymorphism are connected ?
+        
+         Polymorphism occurs when we have many classes that are related to each other by inheritance.
+         Inheritance lets us inherit attributes and methods from another class. Polymorphism uses those methods to perform different tasks. This allows 
+         us to perform a single action in different ways.
+         For example, think of a superclass called Animal that has a method called animalSound(). Subclasses of Animals could be Pigs, Cats, Dogs, 
+         Birds - And they also have their own implementation of an animal sound (the pig oinks, and the cat meows, etc.):
