@@ -24,7 +24,11 @@ Q2. Method overloading and Method Overriding with runtime polymorphism example.
 Q3. Difference between String , String Builder and String Buffer with an example ?
 
 Q.4. What is difference between abstract class and interface ?
+
 <table class="alt">
 <tr><th>Abstract Class</th><th>Interface</th></tr>
-<tr><td>Abstract class has a default constructor and it is called whenever the concrete class is instantiated </td> <td>Interface doesn't have any constructor and it can't be instantiated<td>
+<tr><td>Abstract class has a default constructor and it is called whenever the concrete class is instantiated</td><td>Interface doesn't have any constructor and it can't be instantiated<td></tr>
+<tr><td>Abstract class consists of abstract methods as well as non-abstract methods.</td><td>Interface only contains abstract methods.</td></tr>
+<tr><td>Classes which implement the abstract classes should provide the implementation only for abstract methods.</td><td>Classes which implement the interface should provide implementation for all the methods. </td></tr>
+<tr><td>Abstract class contains instance variables.</td><td>Interface consist only of constants. </td></tr>
 </table>
