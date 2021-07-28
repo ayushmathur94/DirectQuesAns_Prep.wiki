@@ -35,7 +35,7 @@ Q.4. What is difference between abstract class and interface ?
 </table>
 
 
-4. output of the following program : 
+Q5. output of the following program : 
 <pre>
 Class Test{
 public static void main(String args[]){
