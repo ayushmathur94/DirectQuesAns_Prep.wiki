@@ -91,3 +91,5 @@ _______________________________________________________________________
 </pre>
 
 Q7.What are constructors and how many types of constructors are used in Java ?
+
+Q8. Write a Java program to print the Fabonacci series using both recursion and iteration up to a given number ? 
