@@ -25,3 +25,15 @@
         7.) Games 
         8.) Smart Cards etc.
 
+
+4. output of the following program : 
+<pre>
+Class Test{
+public static void main(String args[]){
+
+System.out.println(10+20+"Javatpoint");           // result 10+20= 30   + Javatpoint =>  <b><em> 30Javatpoint </em> </b>
+System.out.println("Javatpoint" + 10 + 20);      // result Javatpoint10 + 20         => <b><em> Javatpoint1020 </em> </b>
+System.out.println(10*20 + "Javatpoint");        // result 10*20 = 200 + Javatpoint  =>  <b><em> 200Javatpoint </em> </b>
+  }
+}
+</pre>
