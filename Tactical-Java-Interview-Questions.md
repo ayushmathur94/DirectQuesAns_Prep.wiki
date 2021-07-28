@@ -37,7 +37,7 @@ Q.4. What is difference between abstract class and interface ?
 
 Q5. output of the following program : 
 <pre>
-Class Test{
+public class Test{
 public static void main(String args[]){
 
 System.out.println(10+20+"Javatpoint");           // result 10+20= 30   + Javatpoint =>  <b><em> 30Javatpoint </em> </b>
@@ -46,3 +46,48 @@ System.out.println(10*20 + "Javatpoint");        // result 10*20 = 200 + Javatpo
   }
 }
 </pre>
+
+Q6. Output of the following program : 
+<pre>
+public class operator{
+
+public static void main(String args[]){
+int a = 4; 
+System.out.println(a++);   // will return value first and then increments a so value will be 4 
+}
+__________________________________________________________________
+
+public class operator {
+
+public static void main(String args[]){
+
+int a = 4; 
+System.out.println(++a);  //    ++ operator is prefix here so it will increment the value and then return the resulted value as 5
+}
+
+}
+
+______________________________________________________________
+
+public class operator {
+public static void main(String args[]){
+
+int a = 4; 
+System.out.println(a--);  //   will return value first and then decrements a , so value will be 4
+
+}
+__________________________________________________________________
+
+public class operator {
+public static void main(String args[]){
+
+int a = 4; 
+System.out.println(--a);   //  -- operator is prefix here so it will decrement the value and then return the resulted value as 3
+}
+
+}
+
+_______________________________________________________________________
+</pre>
+
+Q7.What are constructors and how many types of constructors are used in Java ?
