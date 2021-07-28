@@ -18,6 +18,7 @@ Q1. What is <b>difference between == and .equals() method </b> in Java with an e
 </pre>
 
 
+
 Q2. Method overloading and Method Overriding with runtime polymorphism example. 
 
 
@@ -32,3 +33,16 @@ Q.4. What is difference between abstract class and interface ?
 <tr><td>Classes which implement the abstract classes should provide the implementation only for abstract methods.</td><td>Classes which implement the interface should provide implementation for all the methods. </td></tr>
 <tr><td>Abstract class contains instance variables.</td><td>Interface consist only of constants. </td></tr>
 </table>
+
+
+4. output of the following program : 
+<pre>
+Class Test{
+public static void main(String args[]){
+
+System.out.println(10+20+"Javatpoint");           // result 10+20= 30   + Javatpoint =>  <b><em> 30Javatpoint </em> </b>
+System.out.println("Javatpoint" + 10 + 20);      // result Javatpoint10 + 20         => <b><em> Javatpoint1020 </em> </b>
+System.out.println(10*20 + "Javatpoint");        // result 10*20 = 200 + Javatpoint  =>  <b><em> 200Javatpoint </em> </b>
+  }
+}
+</pre>
