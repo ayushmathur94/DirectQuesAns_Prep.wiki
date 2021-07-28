@@ -93,3 +93,22 @@ _______________________________________________________________________
 Q7.What are constructors and how many types of constructors are used in Java ?
 
 Q8. Write a Java program to print the Fabonacci series using both recursion and iteration up to a given number ? 
+
+Q9. Check whether given number is prime or not ?
+
+Q10. Write a program to check whether the given string is palindrome or not ?
+
+Q11. Write a program to find the factorial of a number  ?
+
+Q12. Difference between throw and throws keywords ?
+
+Q13. What is the output of the following program ?
+ <pre>
+public class Main{
+public static void main(String[] args){
+try{
+throw 90;
+}catch(int e){       // incompatible types int can not be converted to thorwables , in java throwable objects can only be thrown complier will show error
+System.out.println("Caught the exception" + e);
+}
+}
