@@ -6,3 +6,7 @@
 [**Java Interview Topics**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Topics)
 
 [**MultiThreading Questions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Multithreading-Questions)
+
+[**ADP Interview Questions With Solutions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/ADP-Interview-Questions-With-Solutions)
+
+[**Initialization of Variable**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Initialization-of-Variable)
