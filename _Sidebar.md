@@ -10,3 +10,5 @@
 
 [**Initialization of Variable**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Initialization-of-Variable)
 
+[**Tactical Java Interview Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Tactical-Java-Interview-Questions)
+
