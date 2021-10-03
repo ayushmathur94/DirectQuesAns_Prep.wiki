@@ -87,12 +87,14 @@ public class operator {
 public static void main(String args[]){
 
 int a = 4; 
-System.out.println(--a);   //  -- operator is prefix here so it will decrement the value and then return the resulted value as 3
+System.out.println(--a);   //  -- operator is prefix here so it will decrement the value and then return 
+the resulted value as 3
 }
 
 }
 
 _______________________________________________________________________
+
 </pre>
 
 Q7.What are constructors and how many types of constructors are used in Java ?
