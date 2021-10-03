@@ -114,3 +114,5 @@ System.out.println("Caught the exception" + e);
 }
 
 </pre>
+
+Q What is explain internal working of a hash map ? What happens at map.put(k,v) , map.get(k) and map.put(k) ? 
