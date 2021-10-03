@@ -149,13 +149,13 @@
        using Interfaces.
 
 ### Q.) What is Polymorphism ?
-      Polymorphism means many forms/behaviors. Defining a method in multiple classes with the same name with different
+<pre>Polymorphism means many forms/behaviors. Defining a method in multiple classes with the same name with different
       <b>implementations</b> for exhibiting different behaviors of the object is called polymorphism.
       
       We can perform polymorphism in Java by using 
       > Method Overriding 
       > Method Overloading 
-
+</pre>
 ***Q.)*** ***What are the types of Polymorphism ?***
         
         There are two types of polymorphism in Java: ***compile-time polymorphism*** and ***runtime polymorphism***
