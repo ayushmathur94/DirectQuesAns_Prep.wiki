@@ -1,4 +1,4 @@
-[**Core Java Intro Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Basic-Java-Intro-Questions)
+[**Core Java Interview Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Core-Java-Intro-Questions)
 
 [**Object Oriented Programming (OOPs concepts)**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java)
 
