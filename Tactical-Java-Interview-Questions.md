@@ -67,7 +67,8 @@ public class operator {
 public static void main(String args[]){
 
 int a = 4; 
-System.out.println(++a);  //    ++ operator is prefix here so it will increment the value and then return the resulted value as 5
+System.out.println(++a);  //    ++ operator is prefix here so it will increment the value and then return
+the resulted value as 5
 }
 
 }
