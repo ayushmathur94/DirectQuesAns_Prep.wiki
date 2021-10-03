@@ -34,6 +34,14 @@ Q.4. What is difference between abstract class and interface ?
 <tr><td>Abstract class contains instance variables.</td><td>Interface consist only of constants. </td></tr>
 </table>
 
+Q Give a real world example of abstraction ?
+Let’s understand another real-time example. A car owner knows how to drive it. He knows about various components of car and how to use them.
+
+For example, a car owner knows that the accelerator pedal is used to increase the speed of car, and pressing the brake pedal stops it.
+
+To perform these simple actions, you only need to know how to use these components but not need to know how they function.
+
+
 
 Q5. output of the following program : 
 <pre>
