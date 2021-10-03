@@ -10,5 +10,3 @@
 [**ADP Interview Questions With Solutions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/ADP-Interview-Questions-With-Solutions)
 
 [**Initialization of Variable**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Initialization-of-Variable)
-
-[**Topics**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Topics)
