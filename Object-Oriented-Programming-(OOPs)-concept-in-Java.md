@@ -149,10 +149,8 @@
        using Interfaces.
 
 ### Q.) What is Polymorphism ?
-      Polymorphism refers to the ability of OOPs programming languages to differentiate between entities with the same name efficiently. This is done 
-      by Java with the help of the signature and declaration of these entities. So polymorphism means many forms/behaviors. 
-      Defining a method in multiple classes with the same name with different implementations for exhibiting different behaviors of the object 
-      is called polymorphism.
+      Polymorphism means many forms/behaviors. Defining a method in multiple classes with the same name with different
+      <b>implementations</b> for exhibiting different behaviors of the object is called polymorphism.
       
       We can perform polymorphism in Java by using 
       > Method Overriding 
