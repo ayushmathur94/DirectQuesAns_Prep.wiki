@@ -17,10 +17,7 @@ Q1. What is <b>difference between == and .equals() method </b> in Java with an e
 
 </pre>
 
-
-
 Q2. Method overloading and Method Overriding with runtime polymorphism example. 
-
 
 Q3. Difference between String , String Builder and String Buffer with an example ?
 
@@ -124,3 +121,5 @@ System.out.println("Caught the exception" + e);
 </pre>
 
 Q What is explain internal working of a hash map ? What happens at map.put(k,v) , map.get(k) and map.put(k) ? 
+
+
