@@ -1,12 +1,12 @@
-[**Core Java Intro Questions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Basic-Java-Intro-Questions)
+[**Core Java Intro Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Basic-Java-Intro-Questions)
 
+[**Object Oriented Programming (OOPs concepts)**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java)
 
-[**Object Oriented Programming (OOPs concepts)**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java)
+[**Java Interview Topics**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Topics)
 
-[**Java Interview Topics**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Topics)
+[**MultiThreading Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Multithreading-Questions)
 
-[**MultiThreading Questions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Multithreading-Questions)
+[**ADP Interview Questions With Solutions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/ADP-Interview-Questions-With-Solutions)
 
-[**ADP Interview Questions With Solutions**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/ADP-Interview-Questions-With-Solutions)
+[**Initialization of Variable**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Initialization-of-Variable)
 
-[**Initialization of Variable**](https://github.com/ayushmathur94/InterviewSpecificPrep/wiki/Initialization-of-Variable)
