@@ -13,8 +13,9 @@
 
     Abstraction is the concept of hiding of internal implementation while showing only basic interface/functionality 
     to the user. 
-    For example, a method that adds two integers. The internal processing of the method is hidden from the outer 
-    world.  
+    Real Time Example : 
+<pre>1.) ATM machine : we use atm machine for cash withdrawal, mini statement, money transfer etc. But we don't know what things are happening inside ATM machine when we insert ATM card.
+2.) SMS from mobile : when we need to send SMS from our mobile , we simply type the text and send the message. But we don't know the internal processing of the message delivery. </pre>
 
     Ways to Achieve Abstraction :   1.) Using Abstract Class        2.) Using Interface
 
