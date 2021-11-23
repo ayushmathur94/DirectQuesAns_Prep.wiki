@@ -82,3 +82,10 @@ What are inheritance and its types? explain it with real life examples?
 Write down a code using inheritance and overriding.
 Write down a code to implement the hash map.
 Difference between pointer and reference .
+
+--------------
+
+Encapsulation vs  Abstraction
+
+Encapsulation is data hiding(information hiding) while Abstraction is detailed hiding(implementation hiding).
+While encapsulation groups together data and methods that act upon the data, data abstraction deal with exposing the interface to the user and hiding the details of implementation.
