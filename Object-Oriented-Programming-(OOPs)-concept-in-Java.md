@@ -20,10 +20,11 @@
     Ways to Achieve Abstraction :   1.) Using Abstract Class        2.) Using Interface
 
     Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
-    from another class). Abstract class can have abstract as well as non-abstract methods.
+    from another class). Abstract class can have abstract as well as non-abstract methods (concrete methods) .
    
-    Abstract method: can only be used in an abstract class, and it does not have a body. The body is provided by 
-    the subclass (inherited from).
+    Abstract method: abstract method does not have a body (An abstract method is a method that is declared
+    without implementation). The body is provided by the subclass (inherited from). A method defined abstract 
+    must always be redefined in the subclass, thus making overriding compulsory.
   
  [**Example of abstraction via abstract class**](https://github.com/ayushmathur94/InterviewSpecificPrep/blob/3ea776df59ecf7f4b69cc1f1512ecf5bf77ac47a/src/abstractionExample/InheritTheAbsClass.java#L3)
 
