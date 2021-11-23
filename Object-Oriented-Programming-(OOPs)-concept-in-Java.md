@@ -20,7 +20,9 @@
     Ways to Achieve Abstraction :   1.) Using Abstract Class        2.) Using Interface
 
     Abstract class: is a restricted class that cannot be used to create objects (to access it, it must be inherited 
-    from another class). Abstract class can have abstract as well as non-abstract methods (concrete methods) .
+    from another class). Abstract class can have abstract as well as non-abstract methods (concrete methods) . 
+    There can be no object of an abstract class. That is, an abstract class can not be directly instantiated with
+    the new operator.
    
     Abstract method: abstract method does not have a body (An abstract method is a method that is declared
     without implementation). The body is provided by the subclass (inherited from). A method defined abstract 
