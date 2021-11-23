@@ -1,0 +1,78 @@
+Java:
+
+
+
+What is OOP and what are the advantages?
+What is string immutable?
+What is a class that supports string mutable?
+Difference between String and String Buffer?
+Difference Between Array and List?
+What are the classes implemented using Array and Lists?
+Difference Between List, Set, and Map?
+What is WeakHashMap?
+What type of inheritance supported in java?
+What are the Entity Relationships supported in Java-like one-to-one?
+Does java 8 support multiple interfaces?
+Can you define a method in the interface?
+What is Static Overloading and Dynamic Overloading?
+MySQL:
+
+How to add Constraints for an existing table (Syntax)
+Explain DML Operations
+What is a composite key?
+How to add and Drop a Foreign key?
+Explain joins?
+What happens if you use inner join with no conditions?
+What is Stored Procedure?
+Angular:
+
+What are the advantages of angular?
+Angular Directory Structure
+Explain Angular Routing?
+Some questions on pipes?
+JavaScript:
+
+What is the closure?
+Is your Application browser Friendly?
+
+Git:
+
+What is Git?
+Explain a few git commands?
+Explain few syntaxes for git commands?
+How to create a new branch?
+This time already 5, and they said that’s all for now. We will call you back.
+
+
+
+
+----------------------
+
+Below are some of the questions they asked when I attended at 3+ years of experience.
+1. Explain your Application architecture
+2. Find Length of string without using length()
+3. What is a Serializable interface?
+4. What is a Transient variable?
+5. Sample program for linked list implementation. Which is preferred arraylist or linkedlist?
+6. Program to find the number of occurrences of a character in a file.
+7. Why do we go for jpa and ejb? Can we use any other framework?
+8. Which is the package you are familiar with?
+9. How to find number of active user sessions?
+10. How to lock a class? What are the ways to achieve synchronization?
+11. What are inner classes and what are the types?
+12. What is a singleton pattern and explain its real time usage.
+13. Why you are looking for a job change?
+14. Where the configuration files are stored in your application?
+15. Rate yourself in java out of 10.
+16. How do you map entity and table?
+17. Explain sample architecture for retrieving employee details from table.
+18. How quickly you could adapt if you have been put in spring and hibernate?
+19. What is WSDL? What is the advantage of webservices?
+
+Apart from this if you want to know some of the frequently asked questions refer the below links,
+http://www.javatechblog.com/tag/java-interview-questions/
+http://www.javatechblog.com/tag/java-coding-interview-questions/
+
+-------------------------------
+
+You should work on collection multithreading exceptional handling string spring hibernate structs and servelets as well. You have to good in these sections in theory as well as programming part as well. For programming part they will ask the questions from hash map array linked list data structure algorithms questions will be there.
