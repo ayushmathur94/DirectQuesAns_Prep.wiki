@@ -1,7 +1,5 @@
 Java:
 
-
-
 What is OOP and what are the advantages?
 What is string immutable?
 What is a class that supports string mutable?
@@ -76,3 +74,11 @@ http://www.javatechblog.com/tag/java-coding-interview-questions/
 -------------------------------
 
 You should work on collection multithreading exceptional handling string spring hibernate structs and servelets as well. You have to good in these sections in theory as well as programming part as well. For programming part they will ask the questions from hash map array linked list data structure algorithms questions will be there.
+
+--------------
+
+What is oops?
+What are inheritance and its types? explain it with real life examples?
+Write down a code using inheritance and overriding.
+Write down a code to implement the hash map.
+Difference between pointer and reference .
