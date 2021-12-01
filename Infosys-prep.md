@@ -1,11 +1,11 @@
 Java:
 
-What is OOP and what are the advantages?
-What is string immutable?
-What is a class that supports string mutable?
-Difference between String and String Buffer?
-Difference Between Array and List?
-What are the classes implemented using Array and Lists?
+1.  What is OOP and what are the advantages?  &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Advantages-of-object-oriented-programming)
+2.  What is string immutable?
+3.  What is a class that supports string mutable?
+4.  Difference between String and String Buffer?
+5.  Difference Between Array and List?
+6.  What are the classes implemented using Array and Lists?
 Difference Between List, Set, and Map?
 What is WeakHashMap?
 What type of inheritance supported in java?
