@@ -39,3 +39,8 @@ s1 refers to java
 
 </code></pre>
 
+<strong>What’s happening: </strong>
+
+The first line is pretty straightforward: create a new String "java" and refer s1 to it.
+Next, the VM creates another new String "java rules", but nothing refers to it. So, the second String is instantly lost. We can’t reach it.
+The reference variable s1 still refers to the original String "java".
