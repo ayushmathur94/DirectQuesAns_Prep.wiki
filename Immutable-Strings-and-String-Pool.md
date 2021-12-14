@@ -21,5 +21,21 @@ above example the reference was made to refer a newly formed String Object.
  
 
 
+<pre><code> import java.io.*;
+  
+class GFG {
+    public static void main(String[] args)
+    {
+        String s1 = "java";
+        s1.concat(" rules");
+  
+        // Yes, s1 still refers to "java"
+        System.out.println("s1 refers to " + s1);
+    }
+}
 
+<strong>Output: </strong>
+s1 refers to java
+
+</code></pre>
 
