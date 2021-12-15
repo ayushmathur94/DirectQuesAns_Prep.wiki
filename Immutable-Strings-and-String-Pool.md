@@ -1,12 +1,13 @@
 
-String str = "knowledge";
+><pre><strong> String str = "knowledge"; </strong></pre>
 
 This creates a string literal containing "knowledge" and assigns it a reference str.
 
-//assigns a new reference to the same string "knowledge" 
-String s = str;
 
-str = str.concat(" base");
+><pre><b> String s = str; </b></pre>
+//assigns a new reference to the same string "knowledge"  </br>
+
+><pre><b> str = str.concat(" base"); </b> </pre>
 
 This appends " base" to str. 
 
