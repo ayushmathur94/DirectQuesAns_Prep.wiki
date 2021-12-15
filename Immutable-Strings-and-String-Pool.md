@@ -11,7 +11,9 @@ This creates a string literal containing "knowledge" and assigns it a reference 
 
 This appends " base" to str. 
 
+
 HOW IS IT POSSIBLE SINCE STRING OBJECTS ARE IMMUTABLE ?
+
 
 when the above statement is executed, the JVM takes value of String str i.e. "knowledge" and appends  " base" , giving us
 the value "knowledge base" . Now since strings are immutable , the JVM can't assign this value to str, so it creates a new
