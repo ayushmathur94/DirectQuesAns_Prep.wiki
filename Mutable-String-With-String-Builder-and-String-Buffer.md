@@ -10,7 +10,7 @@ Since String is immutable, once created, a String object always has the same val
 s = s.concat("b"); // s+="b" and s=s+"b" also mean the same thing
 </pre>
 
-By contrast, StringBuilder objects are mutable. This class has methods that change the value of the object, rather than just returning new values:
+By contrast, StringBuilder objects are mutable. This class has methods that change the value of the object, rather than just returning new values: <br>
 ![s2](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef2.png)
 <pre>StringBuilder sb = new StringBuilder("a");
 sb.append("b"); </pre>
