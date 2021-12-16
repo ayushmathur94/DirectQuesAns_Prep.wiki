@@ -1,4 +1,4 @@
-Mutable means changing over time or that can be changed. In a mutable string, we can change the value of string and JVM doesn’t create a new object.<br> In a mutable string, we can change the value of the string in the same object. <br>
+Mutable means changing over time or that can be changed. In a mutable string, we can change the value of string and JVM doesn’t create a new object  i.e. In a mutable string, we can change the value of the string in the same object. <br>
 To create a mutable string in java, Java has two classes StringBuffer and StringBuilder.
 
 ### Mutability :
