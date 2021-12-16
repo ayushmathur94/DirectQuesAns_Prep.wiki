@@ -1,8 +1,8 @@
 Java:
 
 1.  What is OOP and what are the advantages?  &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Advantages-of-object-oriented-programming)
-2.  What is string immutable? &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Immutable-Strings-and-String-Pool)
-3.  What is a class that supports string mutable?
+2.  What does string immutable means ? How / Why strings are immutable ? &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Immutable-Strings-and-String-Pool)
+3.  What are the classes that support string mutability / mutable strings ?  
 4.  Difference between String and String Buffer?
 5.  Difference Between Array and List?
 6.  What are the classes implemented using Array and Lists?
