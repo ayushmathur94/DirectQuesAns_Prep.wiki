@@ -2,7 +2,7 @@ Mutable means changing over time or that can be changed. In a mutable string, we
 To create a mutable string in java, Java has two classes StringBuffer and StringBuilder.
 
 ### Mutability :
-String is an example of an immutable type. A String object always represents the same string. StringBuilder is an example of a mutable type. It has methods to delete parts of the string, insert or replace characters, etc.
+String is an example of an immutable type. A String object always represents the same string. StringBuilder is an example of mutable type. It has methods to delete parts of the string, insert or replace characters, etc.
 
 Since String is immutable, once created, a String object always has the same value. To add something to the end of a String, you have to create a new String object:
 
