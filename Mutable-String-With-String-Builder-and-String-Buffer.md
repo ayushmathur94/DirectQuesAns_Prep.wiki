@@ -4,14 +4,14 @@ To create a mutable string in java, Java has two classes StringBuffer and String
 ### Mutability :
 String is an example of an immutable type. A String object always represents the same string. StringBuilder is an example of mutable type. It has methods to delete parts of the string, insert or replace characters, etc.
 
-Since String is immutable, once created, a String object always has the same value. To add something to the end of a String, you have to create a new String object:
-
+Since String is immutable, once created, a String object always has the same value. To add something to the end of a String, you have to create a new String object:  
+![s](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef.png)
 <pre>String s = "a";
 s = s.concat("b"); // s+="b" and s=s+"b" also mean the same thing
 </pre>
 
 By contrast, StringBuilder objects are mutable. This class has methods that change the value of the object, rather than just returning new values:
-
+![s2](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef2.png)
 <pre>StringBuilder sb = new StringBuilder("a");
 sb.append("b"); </pre>
 
@@ -25,6 +25,7 @@ t = t + "c";
 StringBuilder tb = sb;
 tb.append("c");
 </pre>
+![t](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef3.png) <br>
 This shows that changing t had no effect on s, but changing tb affected sb too — possibly to the surprise of the programmer. That’s the essence of the problem we’re going to look at in this reading.
 
 Since we have the immutable String class already, why do we even need the mutable StringBuilder in programming? A common use for it is to concatenate a large number of strings together. Consider this code:
