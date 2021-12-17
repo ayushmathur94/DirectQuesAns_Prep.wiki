@@ -28,7 +28,8 @@ tb.append("c");
 ![t](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef3.png) <br>
 This shows that changing t had no effect on s, but changing tb affected sb too.
 
-Since we have the immutable String class already, why do we even need the mutable StringBuilder in programming? A common use for it is to concatenate a large number of strings together. Consider this code:
+### Since we have the immutable String class already, why do we even need the mutable StringBuilder in programming? 
+A common use for it is to concatenate a large number of strings together. Consider this code:
 <pre>
 String s = "";
 for (int i = 0; i < n; ++i) {
@@ -72,4 +73,4 @@ Value of str2 before change :Learning
 Value of str1 after change :JavaGoal.com
 Value of str2 after change :Learning website
 </pre>
-In the above example, we are creating two mutable strings one is from StringBuffer and another from StringBuilder. Here we are changing the value of string after creation. We can see we do not need to assign the value to assign in the same object, unlike immutable strings.
+In the above example, we are creating two mutable strings one is from StringBuffer and another from StringBuilder. Here we are changing the value of string after creation. We can see we don't need to assign the value to assign in the same object, unlike immutable strings.
