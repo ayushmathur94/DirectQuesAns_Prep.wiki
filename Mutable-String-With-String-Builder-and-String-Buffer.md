@@ -26,7 +26,7 @@ StringBuilder tb = sb;
 tb.append("c");
 </pre>
 ![t](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/stringdef3.png) <br>
-This shows that changing t had no effect on s, but changing tb affected sb too — possibly to the surprise of the programmer. That’s the essence of the problem we’re going to look at in this reading.
+This shows that changing t had no effect on s, but changing tb affected sb too.
 
 Since we have the immutable String class already, why do we even need the mutable StringBuilder in programming? A common use for it is to concatenate a large number of strings together. Consider this code:
 <pre>
