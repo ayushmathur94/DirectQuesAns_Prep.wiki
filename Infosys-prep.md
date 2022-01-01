@@ -4,8 +4,8 @@ Java:
 2.  What does string immutable means ? How / Why strings are immutable ? &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Immutable-Strings-and-String-Pool)
 3.  What are the classes that support string mutability / mutable strings ?  &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Mutable-String-With-String-Builder-and-String-Buffer) 
 4.  Difference between String Builder and String Buffer? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/StringBuffer--VS--StringBuilder)
-5.  Difference Between Array and List?
-6.  What are the classes implemented using Array and Lists?
+5.  Difference Between Array and ArrayList?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/10-Difference-between-Array-vs-ArrayList-in-Java)
+
 Difference Between List, Set, and Map?
 What is WeakHashMap?
 What type of inheritance supported in java?
