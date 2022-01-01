@@ -6,10 +6,10 @@ Java:
 4.  Difference between String Builder and String Buffer? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/StringBuffer--VS--StringBuilder)
 5.  Difference Between Array and ArrayList?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/10-Difference-between-Array-vs-ArrayList-in-Java)
 
-Difference Between List, Set, and Map?
-What is WeakHashMap?
-What type of inheritance supported in java?
-What are the Entity Relationships supported in Java-like one-to-one?
+6. Difference Between List, Set, and Map?
+7. What is WeakHashMap?
+8. What type of inheritance supported in java?
+9. What are the Entity Relationships supported in Java-like one-to-one?
 Does java 8 support multiple interfaces?
 Can you define a method in the interface?
 What is Static Overloading and Dynamic Overloading?
