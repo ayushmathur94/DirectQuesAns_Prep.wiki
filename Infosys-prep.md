@@ -3,7 +3,7 @@ Java:
 1.  What is OOP and what are the advantages?  &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Advantages-of-object-oriented-programming)
 2.  What does string immutable means ? How / Why strings are immutable ? &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Immutable-Strings-and-String-Pool)
 3.  What are the classes that support string mutability / mutable strings ?  &nbsp; [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Mutable-String-With-String-Builder-and-String-Buffer) 
-4.  Difference between String and String Buffer?
+4.  Difference between String Builder and String Buffer? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/StringBuffer--VS--StringBuilder)
 5.  Difference Between Array and List?
 6.  What are the classes implemented using Array and Lists?
 Difference Between List, Set, and Map?
