@@ -11,5 +11,27 @@ emp = null;     // emp becomes Eligible for Garbage Collection
 
 </pre>
 
+### Weak References
+A weak reference is a reference that isn't strong enough to force an object to remain in memory. Using a weak reference , we can simply rely on 
+the garbage collector's ability to determine the reachability of an object on the heap. 
 
+<pre>
+WeakReference weakWidget = new WeakReference(widget);
+</pre>
 
+In the code you can use weakWidget.get() to get the actual Widget object. Of course the weak reference isn't strong enough to prevent garbage collection, so you may find (if there are no strong references to the widget) that weakWidget.get() suddenly starts returning null.
+
+<pre>
+private static void weakReferenceEg(){
+Employee emp = new Employee(1441, "KK");
+WeakReference<Employee>  weakReference = new WeakReference<Employee> (emp);
+System.out.println(weakReference.get());
+emp = null;
+System.gc();
+System.out.println(weakReference.get());
+}
+
+<b> output : </b>
+Employee [id=1441, name=kk]
+null
+</pre>
