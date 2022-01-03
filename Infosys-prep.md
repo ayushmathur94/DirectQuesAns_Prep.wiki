@@ -8,7 +8,7 @@ Java:
 
 6. Difference Between List, Set, and Map? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Difference-b-w-List-Set-and-Map)
 7. What is WeakHashMap? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/WeakHashMap)
-8. What type of inheritance supported in java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-%28OOPs%29-concept-in-Java/_edit#q9-what-are-the-types-of-inheritance-in-java-)
+8. What type of inheritance supported in java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java#q9-what-are-the-types-of-inheritance-in-java-)
 9. What are the Entity Relationships supported in Java-like one-to-one?
 Does java 8 support multiple interfaces?
 Can you define a method in the interface?
