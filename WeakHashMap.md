@@ -42,3 +42,8 @@ Soft Reference is very similar to the weak reference except that it will be clea
 <pre>SoftReference< Employee > softReference = new SoftReference< Employee >(); </pre>
 
 <em>A good example for using soft reference is to implement our own caching strategy. If we use soft references, the objects cached will stay in memory until we have some memory issues and just before the garbage collector or JVM throws out of memory error , it will clear our cache and see that the memory issues are resolved. </em> 
+
+
+### WeakHashMap
+
+A weakhashmap is a good example which uses weak references to its keys. If a weakhashmap is used , the objects will be removed as soon as they are no longer used by any other objects in our application. Although the HashMap itself might be having the key-value pair and pointing to it, since the key itself is a weak reference if anything outside the hashmap is not using it , that entire key-value pair will be deleted from the hashmap.
