@@ -35,3 +35,10 @@ System.out.println(weakReference.get());
 Employee [id=1441, name=kk]
 null
 </pre>
+
+### Soft Reference
+Soft Reference is very similar to the weak reference except that it will be cleared or garbage collected only when there are any memory issues like running out of memory. The garbage collector will reclaim all the soft reference objects before it throws out of memory error. GC will try its best by clearing all the soft reference objects , will try to reclaim the memory , but even then if the memory isn't sufficient then it will throw out of memory error.
+
+<pre>SoftReference<Employee> softReference = new SoftReference<Employee>(); </pre>
+
+<em>A good example for using soft reference is to implement our own caching strategy. If we use soft references, the objects cached will stay in memory until we have some memory issues and just before the garbage collector or JVM throws out of memory error , it will clear our cache and see that the memory issues are resolved. </em> 
