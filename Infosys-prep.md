@@ -6,7 +6,7 @@ Java:
 4.  Difference between String Builder and String Buffer? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/StringBuffer--VS--StringBuilder)
 5.  Difference Between Array and ArrayList?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/10-Difference-between-Array-vs-ArrayList-in-Java)
 
-6. Difference Between List, Set, and Map?
+6. Difference Between List, Set, and Map? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Difference-b-w-List-Set-and-Map)
 7. What is WeakHashMap?
 8. What type of inheritance supported in java?
 9. What are the Entity Relationships supported in Java-like one-to-one?
