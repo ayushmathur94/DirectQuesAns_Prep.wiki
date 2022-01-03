@@ -7,7 +7,7 @@ Java:
 5.  Difference Between Array and ArrayList?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/10-Difference-between-Array-vs-ArrayList-in-Java)
 
 6. Difference Between List, Set, and Map? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Difference-b-w-List-Set-and-Map)
-7. What is WeakHashMap?
+7. What is WeakHashMap? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/WeakHashMap)
 8. What type of inheritance supported in java?
 9. What are the Entity Relationships supported in Java-like one-to-one?
 Does java 8 support multiple interfaces?
