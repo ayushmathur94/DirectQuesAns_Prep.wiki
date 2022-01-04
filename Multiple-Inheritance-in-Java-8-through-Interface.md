@@ -1,0 +1,45 @@
+<b>Multiple Inheritance </b> in Java is nothing but <strong>one class extending more than one class. </strong>Previous versions of Java(until JDk 7) doesn’t support Multiple Inheritance because it causes a famous problem called “Diamond Problem“ and hence indirectly Multiple Inheritance in Java is achieved using Interfaces. After the introduction of Default Methods in Java 8, even the interfaces can also have the method bodies. Let’s see how the Diamond Problem is prevented in Java 8.
+
+
+What is Diamond Problem in Java ? <br>
+Let’s first see What is Diamond Problem in Java and Why Java doesn’t support Multiple Inheritance
+![dp](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/MultpleInheritanceDiamondProblem.png)
+
+<pre>
+Multiple Inheritance in Java Example
+class A
+{
+    public void disp()
+    {
+        System.out.println("A disp() method called");
+    }
+}
+class B extends A
+{
+    @Override
+    public void disp()
+    {
+        System.out.println("B disp() method called");
+    }
+}
+class C extends A
+{
+    @Override
+    public void disp()
+    {
+        System.out.println("C disp() method called");
+    }
+}
+public class D extends B,C //Not Supported by Java
+{
+   public static void main(String args[])
+   {
+       D d = new D();
+       d.disp(); // Ambiguity which disp() to call
+   }
+}
+</pre>
+
+* Class B and Class C inherits Class A and the disp() method of Class A is overridden by both B and C  <br>
+* Class D inherits both Class B and C (Not Supported by Java), If suppose we need to call the disp() method through the instance of Class D, then the Java compiler will not know which method to call whether disp() method of Class B or Class C. It results in ambiguity <br>
+* In order to overcome the above issue, Multiple Inheritance is achieved through Interface. As in Java we can implement more than one java interface.
