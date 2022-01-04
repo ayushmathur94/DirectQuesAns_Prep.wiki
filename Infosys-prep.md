@@ -10,8 +10,8 @@ Java:
 7. What is WeakHashMap? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/WeakHashMap)
 8. What type of inheritance supported in java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java#q9-what-are-the-types-of-inheritance-in-java-)
 9. What are the Entity Relationships supported in Java-like one-to-one?
-10. Does java 8 support multiple inheritance ? Can you define a method in the interface?
-11. What is Static Overloading and Dynamic Overloading?
+10. Does java 8 support multiple inheritance ? Can you define a method in the interface? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Multiple-Inheritance-in-Java-8-through-Interface)
+11. What is Static Overloading and Dynamic Overloading? 
 
 MySQL:
 
