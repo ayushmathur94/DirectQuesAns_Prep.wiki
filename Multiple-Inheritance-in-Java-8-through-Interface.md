@@ -43,3 +43,37 @@ public class D extends B,C //Not Supported by Java
 * Class B and Class C inherits Class A and the disp() method of Class A is overridden by both B and C  <br>
 * Class D inherits both Class B and C (Not Supported by Java), If suppose we need to call the disp() method through the instance of Class D, then the Java compiler will not know which method to call whether disp() method of Class B or Class C. It results in ambiguity <br>
 * In order to overcome the above issue, Multiple Inheritance is achieved through Interface. As in Java we can implement more than one java interface.
+
+
+### Multiple Inheritance in Java 8
+In Java 8 Interface can also have method definition using Default Methods, then obviously it should also result in ambiguity isn’t it ? Yes, but Java 8 can handle this type of compatible issues. Lets look into the below example.
+
+<pre>
+package com.javainterviewpoint;
+
+interface Car
+{
+    public default void drive()
+    {
+        System.out.println("Car is driving");
+    }
+}
+interface Jeep
+{
+    public default void drive()
+    {
+        System.out.println("Jeep is driving");
+    }
+}
+public class Vehicle implements Car,Jeep
+{
+
+    public static void main(String args[])
+    {
+        Vehicle v = new Vehicle();
+        v.drive();
+                
+    }
+}
+</pre>
+when we try to execute above class, we will be getting the “Unresolved compilation problem”
