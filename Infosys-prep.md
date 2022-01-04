@@ -13,6 +13,8 @@ Java:
 10. Does java 8 support multiple inheritance ? Can you define a method in the interface? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Multiple-Inheritance-in-Java-8-through-Interface)
 11. What is Static Overloading and Dynamic Overloading? 
 
+Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can-we-overload-or-override-static-methods-in-java/)
+
 MySQL:
 
 How to add Constraints for an existing table (Syntax)
