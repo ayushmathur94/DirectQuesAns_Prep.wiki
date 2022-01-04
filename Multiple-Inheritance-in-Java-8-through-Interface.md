@@ -77,3 +77,73 @@ public class Vehicle implements Car,Jeep
 }
 </pre>
 when we try to execute above class, we will be getting the “Unresolved compilation problem”
+
+### Explicit Overriding :
+In Java 8 you cannot implement multiple interfaces having same signature, without explicitly overriding the methods in the child class.
+<pre>
+interface Car
+{
+    public default void drive()
+    {
+        System.out.println("Car is driving");
+    }
+}
+interface Jeep
+{
+    public default void drive()
+    {
+        System.out.println("Jeep is driving");
+    }
+}
+public class Vehicle implements Car,Jeep
+{
+    @Override
+    public void drive()
+    {
+        System.out.println("Vehicle is driving");
+    }
+    public static void main(String args[])
+    {
+        Vehicle v = new Vehicle();
+        v.drive();
+    }
+}
+</pre>
+Output :
+Vehicle is driving
+
+Using Super Keyword: 
+
+It is also possible to call the Parent interface method explicitly from the Child class. Lets take the above scenario if we want to call the Car interface drive() method, we can do that with the help of Super Keyword.
+
+<pre>
+interface Car
+{
+    public default void drive()
+    {
+        System.out.println("Car is driving");
+    }
+}
+interface Jeep
+{
+    public default void drive()
+    {
+        System.out.println("Jeep is driving");
+    }
+}
+public class Vehicle implements Car,Jeep
+{
+    @Override
+    public void drive()
+    {
+        Car.super.drive();
+    }
+    public static void main(String args[])
+    {
+        Vehicle v = new Vehicle();
+        v.drive();
+    }
+}
+Output :
+Car is driving
+</pre>
