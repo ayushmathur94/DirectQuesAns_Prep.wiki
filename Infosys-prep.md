@@ -10,9 +10,9 @@ Java:
 7. What is WeakHashMap? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/WeakHashMap)
 8. What type of inheritance supported in java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java#q9-what-are-the-types-of-inheritance-in-java-)
 9. What are the Entity Relationships supported in Java-like one-to-one?
-Does java 8 support multiple interfaces?
-Can you define a method in the interface?
-What is Static Overloading and Dynamic Overloading?
+10. Does java 8 support multiple inheritance ? Can you define a method in the interface?
+11. What is Static Overloading and Dynamic Overloading?
+
 MySQL:
 
 How to add Constraints for an existing table (Syntax)
@@ -22,24 +22,26 @@ How to add and Drop a Foreign key?
 Explain joins?
 What happens if you use inner join with no conditions?
 What is Stored Procedure?
+
 Angular:
 
-What are the advantages of angular?
-Angular Directory Structure
-Explain Angular Routing?
-Some questions on pipes?
+1. What are the advantages of angular?
+2. Angular Directory Structure
+3. Explain Angular Routing?
+4. Some questions on pipes?
+
 JavaScript:
 
-What is the closure?
-Is your Application browser Friendly?
+1. What is the closure?
+2. Is your Application browser Friendly?
 
 Git:
 
-What is Git?
-Explain a few git commands?
-Explain few syntaxes for git commands?
-How to create a new branch?
-This time already 5, and they said that’s all for now. We will call you back.
+1. What is Git?
+2. Explain a few git commands?
+3. Explain few syntaxes for git commands?
+4. How to create a new branch?
+
 
 
 
