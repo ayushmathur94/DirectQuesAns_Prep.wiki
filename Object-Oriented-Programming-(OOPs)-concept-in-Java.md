@@ -223,3 +223,76 @@ Class run{
   }
 }
 </pre>
+
+### Difference between Overloading and Overriding
+* Method overloading is in the same class, where more than one method have the same name but different signatures. While Method overriding is when one of the methods in the super class is redefined in the sub-class. In this case, the signature of the method remains the same.
+* Overriding is what has dynamic binding in Java. Overloading has static binding, and which function is called is determined at compile time, not at runtime.
+
+### What is Dynamic Polymorphism?
+Dynamic Polymorphism in OOPs is the mechanism by which multiple methods can be defined with same name and signature in the superclass and subclass. The call to an overridden method are resolved at run time.
+
+Dynamic Polymorphism Example:
+A reference variable of the super class can refer to a sub class object
+<pre> Doctor obj = new Surgeon();
+
+Consider the statement
+
+obj.treatPatient();
+
+  </pre>
+
+Here the reference variable “obj” is of the parent class, but the object it is pointing to is of the child class 
+
+obj.treatPatient() will execute treatPatient() method of the sub-class – Surgeon
+
+If a base class reference is used to call a method, the method to be invoked is decided by the JVM, depending on the object the reference is pointing to
+
+For example, even though obj is a reference to Doctor, it calls the method of Surgeon, as it points to a Surgeon object
+
+This is decided during run-time and hence termed dynamic or run-time polymorphism
+
+Difference between Static & Dynamic Polymorphism
+Static Polymorphism in Java is a type of polymorphism that collects the information for calling a method at compilation time, whereas Dynamic Polymorphism is a type of polymorphism that collects the information for calling a method at runtime.
+
+<table class="table table-striped">
+<thead>
+<tr>
+<th>
+				<center><br>
+Static Polymorphism </center></th>
+<th>
+				<center><br>
+Dynamic Polymorphism</center></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>
+					It relates to method overloading.</td>
+<td>			It relates to method overriding.</td>
+</tr>
+<tr>
+<td>Errors, if any, are resolved at compile time. Since the code is not executed during compilation, hence the name static.<p></p>
+
+</td>
+<td>	In case a reference variable is calling an overridden method, the method to be invoked is determined by the object, your reference variable is pointing to. This is can be only determined at runtime when code in under execution, hence the name dynamic.
+<tr>
+<td>
+<p><strong>Ex:</strong></p>
+<pre>void sum (int a , int b);
+void sum (float a, double b);
+int sum (int a, int b); //compiler gives error.
+
+</pre>
+</td>
+<td>
+<p><strong>Ex:</strong></p>
+<pre>//reference of parent pointing to child object
+ Doctor obj = new Surgeon();
+// method of child called
+obj.treatPatient();
+</pre>
+</td>
+</tr>
+</tbody>
+</table>
