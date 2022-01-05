@@ -11,9 +11,16 @@ Java:
 8. What type of inheritance supported in java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java#q9-what-are-the-types-of-inheritance-in-java-)
 9. What are the Entity Relationships supported in Java-like one-to-one?
 10. Does java 8 support multiple inheritance ? Can you define a method in the interface? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Multiple-Inheritance-in-Java-8-through-Interface)
-11. What is Static Overloading and Dynamic Overloading? 
+11. What is Static Overloading and Dynamic Overloading?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-Oriented-Programming-(OOPs)-concept-in-Java)
 
 Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can-we-overload-or-override-static-methods-in-java/)
+
+12. What is a Serializable interface?
+13. What is a Transient variable?
+14. How to lock a class? What are the ways to achieve synchronization?
+15. What are inner classes and what are the types?
+16. What is a singleton pattern and explain its real time usage.
+17. How do you map entity and table?
 
 MySQL:
 
@@ -53,20 +60,20 @@ Git:
 Below are some of the questions they asked when I attended at 3+ years of experience.
 1. Explain your Application architecture
 2. Find Length of string without using length()
-3. What is a Serializable interface?
-4. What is a Transient variable?
+//3. What is a Serializable interface?
+//4. What is a Transient variable?
 5. Sample program for linked list implementation. Which is preferred arraylist or linkedlist?
 6. Program to find the number of occurrences of a character in a file.
 7. Why do we go for jpa and ejb? Can we use any other framework?
 8. Which is the package you are familiar with?
 9. How to find number of active user sessions?
-10. How to lock a class? What are the ways to achieve synchronization?
-11. What are inner classes and what are the types?
-12. What is a singleton pattern and explain its real time usage.
+//10. How to lock a class? What are the ways to achieve synchronization?
+//11. What are inner classes and what are the types?
+//12. What is a singleton pattern and explain its real time usage.
 13. Why you are looking for a job change?
 14. Where the configuration files are stored in your application?
 15. Rate yourself in java out of 10.
-16. How do you map entity and table?
+//16. How do you map entity and table?
 17. Explain sample architecture for retrieving employee details from table.
 18. How quickly you could adapt if you have been put in spring and hibernate?
 19. What is WSDL? What is the advantage of webservices?
