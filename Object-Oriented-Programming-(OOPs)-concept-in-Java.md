@@ -189,3 +189,37 @@
 ### Q.) What is Association , Aggregation and Composition ?
  
 [Best Described AssociationAggComp](https://www.geeksforgeeks.org/association-composition-aggregation-java/)
+
+### Imp Polymorphism : 
+### Method Overriding in Java
+Method Overriding is redefining a super class method in a sub class.
+
+<b>Rules for Method Overriding </b>
+* The method signature i.e. method name, parameter list and return type have to match exactly.
+* The overridden method can widen the accessibility but not narrow it, i.e. if it is private in the base class, the child class can make it public but not vice versa.
+
+![moverrid](https://github.com/ayushmathur94/DirectQuesAns_Prep/blob/master/method-overriding.jpg)
+
+<pre>
+class Doctor{
+  public void treatPatient(){
+  // treatPatient method
+  
+}
+class Surgeon extends Doctor{
+  public void treatPatient(){
+  // treatPatient method
+  }
+}
+Class run{
+  public static void main (String args[]){
+    Doctor doctorObj = new Doctor()
+	// treatPatient method in class Doctor will be executed
+    doctorObj.treatPatient();
+   
+    Surgeon surgeonObj = new Surgeon();
+    // treatPatient  method in class Surgeon  will be executed
+    surgeonObj.treatPatient();
+  }
+}
+</pre>
