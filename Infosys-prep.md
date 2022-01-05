@@ -15,7 +15,8 @@ Java:
 
 Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can-we-overload-or-override-static-methods-in-java/)
 
-12. What is a Serializable interface?
+12. What is a Serializable interface? [Answer](https://www.geeksforgeeks.org/serializable-interface-in-java/)
+<br>[see this !! ](youtube.com/watch?v=qo9S2CeoqQE)
 13. What is a Transient variable?
 14. How to lock a class? What are the ways to achieve synchronization?
 15. What are inner classes and what are the types?
