@@ -17,7 +17,7 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 
 12. What is a Serializable interface? [Answer](https://www.geeksforgeeks.org/serializable-interface-in-java/)
 <br>[see this !! ](youtube.com/watch?v=qo9S2CeoqQE)
-13. What is a Transient variable?
+13. What is a Transient variable? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Transient-Keyword)
 14. How to lock a class? What are the ways to achieve synchronization?
 15. What are inner classes and what are the types?
 16. What is a singleton pattern and explain its real time usage.
