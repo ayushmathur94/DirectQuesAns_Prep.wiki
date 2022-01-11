@@ -1,0 +1,2 @@
+### What are wrapper classes in Java?
+All primitive data types in Java have a class associated with them – known as wrapper classes. They’re known as wrapper classes because they ‘wrap’ the primitive data type into an object for the class. In short, they convert Java primitives into objects.
