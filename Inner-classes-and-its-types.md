@@ -28,7 +28,7 @@ OuterClass.StaticNestedClass nestedObject =
 This helps in easy documentation and better maintenance of the code.
 
 
-local inner class
+### Method Local Inner Class
 If a class is defined in a method body, it’s known as local inner class.
 
 Since the local inner class is not associated with Object, we can’t use private, public or protected access modifiers with it. The only allowed modifiers are abstract or final.
@@ -274,3 +274,7 @@ Outer: 4
 </pre>
 Notice that when OuterClass is compiled, separate class files are created for the inner class, local inner class, and static nested class.
 
+### Benefits of Java Inner Class
+* If a class is useful to only one class, it makes sense to keep it nested and together. It helps in the packaging of the classes.
+* Java inner classes implements encapsulation. Note that inner classes can access outer class private members and at the same time we can hide inner class from outer world.
+* Keeping the small class within top-level classes places the code closer to where it is used and makes the code more readable and maintainable.
