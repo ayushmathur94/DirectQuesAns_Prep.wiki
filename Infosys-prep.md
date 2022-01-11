@@ -22,6 +22,8 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 15. What are inner classes and what are the types?
 16. What is a singleton pattern and explain its real time usage.
 17. How do you map entity and table?
+18. What are wrapper classes in Java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Wrapper-classes-in-Java)
+
 
 MySQL:
 
