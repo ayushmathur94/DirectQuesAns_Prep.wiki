@@ -1,0 +1,1 @@
+Inner classes in Java are the classes that are defined inside the scope of another class or interface. Inner classes are also called nested classes. This helps in easy documentation and better maintenance of the code.
