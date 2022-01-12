@@ -1,5 +1,5 @@
 ### Creational Design Patterns
-Singleton Pattern  [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern) <br>
+Singleton Pattern  &nbsp; [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern) <br>
 Factory Pattern <br>
 Abstract Factory Pattern <br>
 Builder Pattern <br>
@@ -86,3 +86,5 @@ Another singleton example :
     }
 }
 </pre>
+
+for detailed singleton pattern read this from [journaldev](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples) and [howtodoinjava](https://howtodoinjava.com/design-patterns/creational/singleton-design-pattern-in-java)
