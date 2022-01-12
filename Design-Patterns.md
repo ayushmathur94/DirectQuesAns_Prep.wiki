@@ -30,3 +30,37 @@ Memento Pattern
 DAO Design Pattern <br>
 Dependency Injection Pattern <br>
 MVC Pattern <br>
+
+## Singleton Pattern
+1. Singleton Pattern restricts instantiation of class and ensures that only one instance of the class exists in the Java Virtual Machine. It seems to be a very simple design pattern but when it comes to implementation, it comes with a lot of implementation concerns.
+2. The singleton class must provide a global access point to get the instance of the class. (ie the instance should be globally accessible.)
+3. Singleton classes are used for logging, driver objects, caching and thread pool, database connections.
+4. Singleton design pattern is also used in other design patterns like Abstract Factory, Builder, Prototype, Facade etc.
+5. java.lang.Runtime and java.awt.Desktop are 2 singleton classes provided by JVM.
+6. Outer classes should be prevented to create instance of singleton class.
+
+<b>Implementation of Singleton class
+
+An implementation of singleton class should have following properties:
+
+1. It should have only one instance : This is done by providing an instance of the class from within the class. Outer classes or subclasses should be prevented to create the instance. This is done by making the constructor private in java so that no class can access the constructor and hence cannot instantiate it. 
+2. Instance should be globally accessible : Instance of singleton class should be globally accessible so that each class can use it. In Java, it is done by making the access-specifier of instance public. <br>
+<b>OR</b><br> 
+Private static variable of the same class that is the only instance of the class. And then, declare 
+Public static method that returns the instance of the class, this is the global access point for outer world to get the instance of the singleton class.
+
+<pre>
+
+//A singleton class should have public visibility
+//so that complete application can use
+public class Book {
+    
+  //static instance of class globally accessible
+  public static Book instance = new Book();
+  private Book() {
+    // private constructor so that class
+    //cannot be instantiated from outside
+    //this class
+  }
+}
+</pre>
