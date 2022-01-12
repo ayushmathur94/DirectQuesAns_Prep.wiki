@@ -1,5 +1,5 @@
 ### Creational Design Patterns
-Singleton Pattern <br>
+Singleton Pattern  [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern) <br>
 Factory Pattern <br>
 Abstract Factory Pattern <br>
 Builder Pattern <br>
