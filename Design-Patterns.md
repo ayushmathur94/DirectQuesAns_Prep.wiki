@@ -1,4 +1,5 @@
 ### Creational Design Patterns
+<b> Creational design patterns provide solution to instantiate an object in the best possible way for specific situations. These are related to object creation. </b><br>
 Singleton Pattern  &nbsp; [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern) <br>
 Factory Pattern <br>
 Abstract Factory Pattern <br>
@@ -88,3 +89,6 @@ Another singleton example :
 </pre>
 
 for detailed singleton pattern read this from [journaldev](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples) and [howtodoinjava](https://howtodoinjava.com/design-patterns/creational/singleton-design-pattern-in-java)
+
+## Factory Pattern
+The factory design pattern is used when we have a superclass with multiple sub-classes and based on input, we need to return one of the sub-class. This pattern takes out the responsibility of the instantiation of a class from the client program to the factory class. We can apply a Singleton pattern on the Factory class or make the factory method static.
