@@ -25,6 +25,7 @@ public class Test {
 }
 
 * Both s1 and s2 refer to different objects.
-* When we use the == operator for s1 and s2 comparison, the result is true as both have the same addresses in the string constant pool.
+* When we use the == operator for s1 and s2 comparison, the result is true as both have the same 
+  addresses in the string constant pool.
 * Using equals, the result is true because it’s only comparing the values given in s1 and s2.
 </pre>
