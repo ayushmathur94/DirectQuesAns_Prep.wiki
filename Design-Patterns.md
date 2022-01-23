@@ -219,12 +219,12 @@ public class ComputerFactory {
 		return null;
 	}
 }
-Some important points about Factory Design Pattern method are;
+</pre>
+<b> Some important points about Factory Design Pattern method are : </b>
 
-We can keep Factory class Singleton or we can keep the method that returns the subclass as static.
-Notice that based on the input parameter, different subclass is created and returned. getComputer is the factory method.
-factory pattern java, factory pattern, factory design pattern, factory pattern class diagram
-
+* We can keep Factory class Singleton or we can keep the method that returns the subclass as static.
+* Notice that based on the input parameter, different subclass is created and returned. getComputer is the factory method.
+<pre>
 Here is a simple test client program that uses above factory design pattern implementation.
 
 package com.journaldev.design.test;
