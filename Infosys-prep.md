@@ -24,7 +24,7 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 17. How do you map entity and table?
 18. What are wrapper classes in Java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Wrapper-classes-in-Java)
 19. What is constructor ?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Constructor)
-
+20. When you can use the super keyword ? [Answer](https://github.com/ayushmathur94/JavaNotes/wiki/super-keyword#q-when-can-you-use-the-super-keyword)
 
 MySQL:
 
