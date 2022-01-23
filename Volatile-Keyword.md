@@ -1,1 +1,2 @@
-Volatile keyword is used as an indicator to Java compiler and Thread that do not cache the value of this variable and always read it from the main memory.
+* Volatile keyword is used as an indicator to Java compiler and Thread that do not cache the value of this variable and always read it from the main memory.
+* Volatile keyword cannot be used with method or class and it can only be used with a variable.
