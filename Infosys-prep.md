@@ -23,6 +23,7 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 16. What is a singleton pattern and explain its real time usage.
 17. How do you map entity and table?
 18. What are wrapper classes in Java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Wrapper-classes-in-Java)
+19. What is constructor ?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Constructor)
 
 
 MySQL:
