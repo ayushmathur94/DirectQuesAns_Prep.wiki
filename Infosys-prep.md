@@ -27,6 +27,8 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 20. When you can use the super keyword ? [Answer](https://github.com/ayushmathur94/JavaNotes/wiki/super-keyword#q-when-can-you-use-the-super-keyword)
 21.  What is the difference between  == and .equals() Method in Java ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Difference-Between-==-and-.equals()-Method-in-Java)
 22. What is volatile keyword in Java ?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Volatile-Keyword)
+23.What is a marker interface ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Marker-Interface)
+24.What is object cloning in Java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/object-cloning-in-Java)
 
 MySQL:
 
