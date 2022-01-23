@@ -20,7 +20,7 @@ Read this !! [overloading overriding ques ans](https://www.geeksforgeeks.org/can
 13. What is a Transient variable? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Transient-Keyword)
 14. How to lock a class? What are the ways to achieve synchronization? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Object-level-lock-vs-Class-level-lock-in-Java)
 15. What are inner classes and what are the types? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Inner-classes-and-its-types)
-16. What is a singleton pattern and explain its real time usage.
+16. What is a singleton pattern and explain its real time usage. [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern)
 17. How do you map entity and table?
 18. What are wrapper classes in Java? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Wrapper-classes-in-Java)
 19. What is constructor ?  [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Constructor)
