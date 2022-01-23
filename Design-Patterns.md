@@ -91,4 +91,8 @@ Another singleton example :
 for detailed singleton pattern read this from [journaldev](https://www.journaldev.com/1377/java-singleton-design-pattern-best-practices-examples) and [howtodoinjava](https://howtodoinjava.com/design-patterns/creational/singleton-design-pattern-in-java)
 
 ## Factory Pattern
-The factory design pattern is used when we have a superclass with multiple sub-classes and based on input, we need to return one of the sub-class. This pattern takes out the responsibility of the instantiation of a class from the client program to the factory class. We can apply a Singleton pattern on the Factory class or make the factory method static.
+
+* Factory Design pattern is based on Encapsulation object oriented concept. Factory method is used to create different object from factory often refereed as Item and it encapsulate the creation code. So instead of having object creation code on client side we encapsulate inside Factory method in Java.
+* The factory design pattern is used when we have a superclass with multiple sub-classes and based on input, we need to return one of the sub-class. This pattern takes out the responsibility of the instantiation of a class from the client program to the factory class. We can apply a Singleton pattern on the Factory class or make the factory method static. . One of the best examples of factory pattern in Java is BorderFactory Class of Swing API.
+
+
