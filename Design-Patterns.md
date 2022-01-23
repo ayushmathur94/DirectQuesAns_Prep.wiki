@@ -1,7 +1,7 @@
 ### Creational Design Patterns
 <b> Creational design patterns provide solution to instantiate an object in the best possible way for specific situations. These are related to object creation. </b><br>
 Singleton Pattern  &nbsp; [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#singleton-pattern) <br>
-Factory Pattern <br>
+Factory Pattern &nbsp; [see here](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Design-Patterns#factory-pattern) <br> 
 Abstract Factory Pattern <br>
 Builder Pattern <br>
 Prototype Pattern
