@@ -58,4 +58,8 @@ Q29. What is the importance of the web.xml in Spring MVC?
 
 Q30.  What is the importance of @Required annotation?
 
- 
+Q31. How can you achieve thread-safety in beans?
+
+Q32.  What are Spring Interceptors?
+
+Q33. What are the differences between the <context:annotation-config> vs <context:component-scan> tags?
