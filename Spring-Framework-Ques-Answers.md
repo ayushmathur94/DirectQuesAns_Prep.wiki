@@ -50,6 +50,7 @@ Q25. Can we have multiple Spring Configuration Files in One Project ?
 
 Q26. What is Spring Security ?
 
+Q27. Can you create a controller without using @Controller or @RestController annotations?
 
 
  
