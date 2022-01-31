@@ -52,5 +52,7 @@ Q26. What is Spring Security ?
 
 Q27. Can you create a controller without using @Controller or @RestController annotations?
 
+Q28. What is ContextLoaderListener and what does it do?
+
 
  
