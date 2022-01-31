@@ -12,3 +12,4 @@
 
 [**Tactical Java Interview Questions**](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Tactical-Java-Interview-Questions)
 
+[Java-Interveiw-Ques-Ans](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Java-Interveiw-Ques-Ans-Prep)
