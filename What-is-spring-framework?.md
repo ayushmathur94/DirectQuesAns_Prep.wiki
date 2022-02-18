@@ -8,4 +8,6 @@
 # What are features of Spring ?
 Following are few of the features and benefits of using Spring Framework:
 
+Lightweight - Spring is light weight when it comes to size and transparency. The basic version of spring framework is around 2mb.
 
+Inversion of Control (IOC) - loose coupling is achieved in spring using the technique of Inversion of Control . The objects give their dependencies instead of creating or looking for dependent objects.
