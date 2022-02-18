@@ -1,6 +1,6 @@
 Q1. What is Spring Framework ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/What-is-spring-framework%3F#what-is-spring-framework)
 
-Q. What are features of Spring ?
+Q. What are features of Spring ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/What-is-spring-framework%3F#what-are-features-of-spring-)
 
 Q. Name some of the important Spring Modules ?
 
