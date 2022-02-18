@@ -20,7 +20,7 @@ Following are few of the features and benefits of using Spring Framework:
 
 **JDBC Exception Handling** - The JDBC abstraction layer of Spring offers a meaningful exception hierarchy, which simplifies the error handling strategy. Spring provides a convenient API to translate technology-specific exceptions (thrown by JDBC, Hibernate or JDO, etc) into consistent, unchecked exceptions.
 
-**Integration with Hibernate, JDO and ibatis** : Spring provides best integration services with Hibernate, JPA, JDO and ibatis.
+**Integration with Hibernate, JDO and ibatis** - Spring provides best integration services with Hibernate, JPA, JDO and ibatis.
 
 
 
