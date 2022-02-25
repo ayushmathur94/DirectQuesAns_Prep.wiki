@@ -1,3 +1,10 @@
+# What is IOC ?
+
+IoC is also known as dependency injection (DI). 
+Spring IoC Container is the core of Spring Framework. It creates the objects, configures and assembles their dependencies, manages their entire life cycle. The Container uses Dependency Injection(DI) to manage the components that make up the application. It gets the information about the objects from a configuration file(XML) or Java Code or Java Annotations and Java POJO class. These objects are called Beans. Since the Controlling of Java objects and their lifecycle is not done by the developers, hence the name Inversion Of Control. 
+
+
+
 # What is Dependency Injection ?
 * Dependency Injection design pattern allows us to remove the hard-coded dependencies and make our application loosely coupled, extendable and maintainable. 
 * We can implement dependency injection pattern to move the dependency resolution from compile time to runtime.
