@@ -11,3 +11,15 @@
 
 **Disadvantages of Dependency Injection:** . <br>
 1). If overused, it can lead to maintenance issue because effect of changes are known at "runtime".
+
+# How do we implement DI in Spring Framework?
+We can use Spring XML based as well as Annotation based configuration to implement DI in spring applications. <br>
+See here for detailed understanding [see here ](https://www.journaldev.com/2410/spring-dependency-injection)
+
+# What are the different types of dependency injection ?
+Constructor-based dependency injection − Constructor-based DI is accomplished when the container invokes a class constructor with a number of arguments, each representing a dependency on other class.
+
+Setter-based dependency injection − Setter-based DI is accomplished by the container calling setter methods on your beans after invoking a no-argument constructor or no-argument static factory method to instantiate your bean.
+
+# Which DI would you suggest Constructor-based or setter-based DI?
+Since you can mix both, Constructor- and Setter-based DI, it is a good rule of thumb to use constructor arguments for mandatory dependencies and setters for optional dependencies. Note that the use of a @Required annotation on a setter can be used to make setters required dependencies.
