@@ -58,5 +58,5 @@ In the form of the model object. Finally, the DispatcherServlet class uses ViewR
 
 **7) Spring Web:** 
 Spring's Web module provides basic web-oriented integration features, such as multipart file-upload functionality, the initialization of IOC container using Servlet listeners and a web oriented application context.
-The Web-Socket module of the SpringFramework provides support for Web-Socket. It provides bi-direction communication between  server side and client side in web-related applications.
-The Web-Portlet Spring module insists on implementing MVC in a portlet environment. The functionality of Web-Portlet is same as that of Web-Servlet of Spring.
+The _**Web-Socket**_ module of the SpringFramework provides support for Web-Socket. It provides bi-direction communication between  server side and client side in web-related applications.
+The **_Web-Portlet_** Spring module insists on implementing MVC in a portlet environment. The functionality of Web-Portlet is same as that of Web-Servlet of Spring.
