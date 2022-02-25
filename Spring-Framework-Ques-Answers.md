@@ -4,7 +4,7 @@ Q. What are features of Spring ? [Answer](https://github.com/ayushmathur94/Direc
 
 Q. Name some of the important Spring Modules ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/What-is-spring-framework%3F#name-some-of-the-important-spring-modules)
 
-Q. What is Dependency Injection ?
+Q. What is Dependency Injection ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/Dependency-Injection)
 
 Q. What is IOC ?
 
