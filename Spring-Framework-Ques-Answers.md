@@ -6,8 +6,6 @@ Q. Name some of the important Spring Modules ? [Answer](https://github.com/ayush
 
 Q. What is IOC ? And What is Dependency Injection ? [Answer](https://github.com/ayushmathur94/DirectQuesAns_Prep/wiki/IOC-and-Dependency-Injection)
 
-Q. How proxy in Spring Works ?
-
 Q. How can we inject bean into our class using dependency injection ? 
 
 Q. Explain Different modes of auto wiring ?
