@@ -1,11 +1,13 @@
 **1.** **What is Java** **?** 
  
+Java is a programming language and a platform. ( Platform : Any software or hardware environment in which a program runs is called a platform ). Since Java has its own runtime environment (Java Runtime Environment), therefore it can be called platform.
+
 Java is general purpose , class based , object oriented programming language. Java is strictly typed 
         language, meaning variables and functions must be explicitly(clearly, unambiguously) defined.
 
 
 * The programming languages which can fulfill the needs of a wide variety of domains are called as general 
-         purpose programming languages.
+         purpose programming   
 
 
 **2.** **Define Java as a Platform** **?** 
